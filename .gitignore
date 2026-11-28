@@ -5,6 +5,9 @@ __pycache__/
 .venv/
 .ipynb_checkpoints/
 .DS_Store
+.env
+.env.*
+wandb/
 
 # Source images and generated model artifacts
 data/raw/
@@ -15,8 +18,36 @@ splits/
 
 # Generated reports
 reports/*
+
+# Final HW3 metric tables (including fold metrics and train composition)
+!reports/M-full/
+reports/M-full/*
+!reports/M-full/age_slices.csv
+!reports/M-full/mp_slices.csv
+!reports/M-full/resolution_metrics.csv
+!reports/M-full/seed_robustness.csv
+!reports/M-full/train_size_robustness.csv
+
+# Final figures
 !reports/figures/
 reports/figures/*
 !reports/figures/hard_errors.png
 !reports/figures/roc_oof.png
 !reports/figures/pr_oof.png
+!reports/figures/resolution_analysis.png
+!reports/figures/experiment_comparison.png
+!reports/figures/wandb_tracking.png
+!reports/figures/M-full/
+!reports/figures/A-age/
+!reports/figures/A-sex/
+!reports/figures/A-site/
+reports/figures/*/*
+!reports/figures/*/roc_oof.png
+!reports/figures/*/pr_oof.png
+!reports/figures/*/resolution_analysis.png
+!reports/figures/*/hard_errors.png
+!reports/figures/M-full/error_analysis.png
+!reports/figures/M-full/age_slices.png
+!reports/figures/M-full/mp_slices.png
+!reports/figures/M-full/seed_robustness.png
+!reports/figures/M-full/train_size_robustness.png
