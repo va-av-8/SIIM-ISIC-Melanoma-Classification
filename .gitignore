@@ -18,6 +18,17 @@ splits/
 
 # Generated reports
 reports/*
+
+# Final HW3 metric tables (including fold metrics and train composition)
+!reports/M-full/
+reports/M-full/*
+!reports/M-full/age_slices.csv
+!reports/M-full/mp_slices.csv
+!reports/M-full/resolution_metrics.csv
+!reports/M-full/seed_robustness.csv
+!reports/M-full/train_size_robustness.csv
+
+# Final figures
 !reports/figures/
 reports/figures/*
 !reports/figures/hard_errors.png
